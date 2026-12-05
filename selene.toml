@@ -1,0 +1,5 @@
+std = "selene-std"
+exclude = ["Packages/**", "sync/ReplicatedStorage/Packages/**", "sync/ReplicatedStorage/WallyPackages/**"]
+
+[lints]
+mixed_table = "allow"

@@ -1,0 +1,7 @@
+{
+  "name": "game-template",
+  "private": true,
+  "scripts": {
+    "packages": "wally install && rojo sourcemap packages.project.json -o packages.sourcemap.json && wally-package-types --sourcemap packages.sourcemap.json Packages/ && azul push -s Packages -d ReplicatedStorage.WallyPackages --rojo --destructive && azul"
+  }
+}

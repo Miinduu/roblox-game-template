@@ -1,0 +1,17 @@
+{
+  "luau-lsp.plugin.enabled": true,
+  "luau-lsp.sourcemap.enabled": true,
+  "luau-lsp.sourcemap.autogenerate": false,
+  "luau-lsp.sourcemap.sourcemapFile": "sourcemap.json",
+  "luau-lsp.sourcemap.includeNonScripts": true,
+  "luau-lsp.platform.type": "roblox",
+  "luau-lsp.types.roblox": true,
+  "luau-lsp.require.mode": "relativeToFile",
+  "[luau]": {
+    "editor.defaultFormatter": "JohnnyMorganz.stylua",
+    "editor.formatOnSave": true
+  },
+  "files.exclude": { "Packages": true },
+  "search.exclude": { "Packages": true, "sync/ReplicatedStorage/WallyPackages": true },
+  "luau-lsp.ignoreGlobs": ["Packages/**", "**/_Index/**"]
+}

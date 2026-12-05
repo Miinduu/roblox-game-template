@@ -1,0 +1,7 @@
+/Packages/
+sync/ReplicatedStorage/WallyPackages/
+sourcemap.json
+packages.sourcemap.json
+node_modules/
+*.rbxl.lock
+*.rbxlx.lock
