@@ -20,9 +20,10 @@ Both sides (`ReplicatedStorage/Shared`):
 - `Network` — packet definitions, one module per feature. Never define a packet anywhere else.
 - `Modules` — other code both sides use.
 
-Packages (`ReplicatedStorage`):
-- `Packages` — modules copied in by hand: Packet, ProfileStore, Signal, Trove.
-- `WallyPackages` — React and other Wally packages. Generated, never edit by hand.
+Packages (`ReplicatedStorage/Packages`):
+- Packet, ProfileStore, Signal, Trove — copied in by hand.
+- `WallyPackages` — React and other Wally packages. Generated, never edit by hand. Require them with
+  `ReplicatedStorage.Packages.WallyPackages.React`.
 
 A request goes UI → Controller → Network → Service → PlayerRepository.
 

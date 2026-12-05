@@ -44,8 +44,10 @@ ReplicatedStorage
 │  └─ Modules                    other code both sides use
 │     ├─ startServices           runs each service's Init, then Start
 │     └─ formatNumber            1500 -> "1.5K"
-├─ Packages                      copied in by hand: Packet, ProfileStore, Signal, Trove
-└─ WallyPackages                 installed by Wally: React. Don't edit these.
+└─ Packages                      code by other people
+   ├─ Packet, ProfileStore,      copied in by hand
+   │  Signal, Trove
+   └─ WallyPackages              installed by Wally: React. Don't edit these.
 
 StarterPlayer
 └─ StarterPlayerScripts

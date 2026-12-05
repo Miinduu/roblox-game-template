@@ -2,7 +2,7 @@
 -- Makes a ScreenGui and returns the React root that renders into it.
 local Players = game:GetService("Players")
 local ReplicatedStorage = game:GetService("ReplicatedStorage")
-local ReactRoblox = require(ReplicatedStorage.WallyPackages.ReactRoblox)
+local ReactRoblox = require(ReplicatedStorage.Packages.WallyPackages.ReactRoblox)
 
 return function(name: string)
 	local screenGui = Instance.new("ScreenGui")

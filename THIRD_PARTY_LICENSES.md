@@ -1,6 +1,6 @@
 # Package licenses
 
-This template includes these packages, in `ReplicatedStorage/Packages` and `ReplicatedStorage/WallyPackages`.
+This template includes these packages, in `ReplicatedStorage/Packages` and `ReplicatedStorage/Packages/WallyPackages`.
 
 ## Packet
 

@@ -12,6 +12,6 @@
     "editor.formatOnSave": true
   },
   "files.exclude": { "Packages": true },
-  "search.exclude": { "Packages": true, "sync/ReplicatedStorage/WallyPackages": true },
+  "search.exclude": { "Packages": true, "sync/ReplicatedStorage/Packages/WallyPackages": true },
   "luau-lsp.ignoreGlobs": ["Packages/**", "**/_Index/**"]
 }
